@@ -163,16 +163,17 @@ Based on the analysis, the following areas could be considered:
 - **Category Strategy:** Monitor Technology performance and evaluate opportunities to maintain its contribution to overall sales.
 - **Product Strategy:** Further evaluate high sales-per-order sub-categories such as Copiers and Machines alongside their relatively lower order volumes.
 - **Customer Segmentation:** Use segment-level performance to support more targeted customer engagement and sales strategies.
+
 ## Dashboard Preview
 
 ### Sales Performance Analysis
 
-![Sales Dashboard](Screenshots/Sales Analysis.png)
+![Sales Dashboard](Screenshots/sales_analysis.png)
 
 ### Customer Analysis
 
-![Customer Dashboard](Screenshots/Customer Analysis.png)
+![Customer Dashboard](Screenshots/customer_analysis.png)
 
 ### Product Performance Analysis
 
-![Product Dashboard](Screenshots/Product Analysis.png)
+![Product Dashboard](Screenshots/product_analysis.png)
