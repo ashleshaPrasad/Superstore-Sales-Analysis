@@ -2,7 +2,7 @@
 
 ## Project Overview
 This project analyzes Superstore sales data to understand overall sales performance, customer purchasing behavior, and product performance.
-The analysis was performed using Excel, SQL, and Power BI to demonstrate an end-to-end data analysis workflow — from data exploration and business questions to SQL analysis and interactive dashboards.
+The analysis was performed using Excel, SQL, and Power BI to demonstrate an end-to-end data analysis workflow from data exploration and business questions to SQL analysis and interactive dashboards.
 
 ## Business Objective
 The objective of this analysis is to identify:
@@ -14,9 +14,9 @@ The objective of this analysis is to identify:
 - Differences between sales volume and sales generated per order
 
 ## Tools & Technologies
-- **Microsoft Excel** — Data exploration, pivot tables, calculations and initial analysis
-- **MySQL** — Data querying and business analysis
-- **Power BI** — Interactive dashboards and data visualization
+- **Microsoft Excel** - Data exploration, pivot tables, calculations and initial analysis
+- **MySQL** - Data querying and business analysis
+- **Power BI** - Interactive dashboards and data visualization
 
 ## Dataset
 The dataset contains Superstore transactional sales data, where each row represents a product line within an order.
@@ -57,13 +57,13 @@ Key fields include:
 
 ## Analysis Workflow
 The project followed a structured data analysis workflow:
-1. **Business Understanding** — Defined the key business questions and KPIs.
-2. **Data Understanding** — Examined the dataset structure, dimensions, measures, and transaction grain.
-3. **Data Preparation** — Cleaned and prepared the data for analysis.
-4. **Excel Analysis** — Performed exploratory analysis using formulas, pivot tables, and calculations.
-5. **SQL Analysis** — Loaded the dataset into MySQL and used SQL queries to answer business questions.
-6. **Power BI Visualization** — Built interactive dashboards for Sales, Customer, and Product analysis.
-7. **Business Interpretation** — Consolidated the key findings and observations from the analysis.
+1. **Business Understanding** - Defined the key business questions and KPIs.
+2. **Data Understanding** - Examined the dataset structure, dimensions, measures, and transaction grain.
+3. **Data Preparation** - Cleaned and prepared the data for analysis.
+4. **Excel Analysis** - Performed exploratory analysis using formulas, pivot tables, and calculations.
+5. **SQL Analysis** - Loaded the dataset into MySQL and used SQL queries to answer business questions.
+6. **Power BI Visualization** - Built interactive dashboards for Sales, Customer, and Product analysis.
+7. **Business Interpretation** - Consolidated the key findings and observations from the analysis.
 
 ## Sales Analysis
 The sales analysis was performed to understand overall performance, sales trends, and the contribution of different regions and categories.
@@ -125,7 +125,7 @@ The top **20% of customers contributed 48.48% of total sales**, indicating that 
 The product analysis focused on identifying the products and sub-categories that contribute most to sales, as well as comparing order volume with sales generated per order.
 
 ### Product Performance
-- **Top-Selling Product:** Canon imageCLASS 2200 Advanced Copier — $61.60K
+- **Top-Selling Product:** Canon imageCLASS 2200 Advanced Copier - $61.60K
 - **Top 10 Products' Sales Contribution:** 10.82% of total sales
 
 ### Sub-Category Performance
@@ -148,7 +148,7 @@ This comparison helped distinguish between products that generate sales through 
 - The West region contributed approximately 31.4% of total sales.
 - Technology was the largest category by sales contribution at approximately 36.6%.
 - Consumer customers generated the highest sales, order volume, and customer count among the three segments.
-- Customer purchasing was concentrated around 4–7 orders, with 5 orders being the most common frequency.
+- Customer purchasing was concentrated around 4-7 orders, with 5 orders being the most common frequency.
 - 98.36% of customers were repeat customers, while 1.64% were one-time customers.
 - The top 20% of customers contributed 48.48% of total sales.
 - Phones and Chairs were the highest-selling sub-categories.
@@ -158,7 +158,7 @@ This comparison helped distinguish between products that generate sales through 
 ## Recommendations
 
 Based on the analysis, the following areas could be considered:
-- **Customer Retention:** Focus on retaining high-value customers because the top 20% of customers contribute 48.48% of total sales.
+- **Customer Retention:** Focus on retaining high value customers because the top 20% of customers contribute 48.48% of total sales.
 - **Seasonal Planning:** Use the stronger Q4 sales pattern to support inventory and sales planning during peak periods.
 - **Category Strategy:** Monitor Technology performance and evaluate opportunities to maintain its contribution to overall sales.
 - **Product Strategy:** Further evaluate high sales-per-order sub-categories such as Copiers and Machines alongside their relatively lower order volumes.
